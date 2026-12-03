@@ -5,7 +5,7 @@
 
 🔴 🟡 🟢 &nbsp;&nbsp;&nbsp; <code>rohan@dev — ~/portfolio — zsh</code>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1100&pause=400&color=7EE787&background=0D1117&multiline=true&repeat=false&width=820&height=220&lines=%24+whoami;Rohan+Bhatia+%C2%B7+GenAI+%2F+LLM+Engineer;%24+cat+now.txt;%E2%86%92+building+ClauseLens%3A+AI+rental+lease+analyzer;%24+ls+shipped%2F;llm-router%2F+++gc-ledger%2F+++gitaverse-icicc24.pdf" alt="$ whoami → Rohan Bhatia · GenAI / LLM Engineer · building ClauseLens" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=1100&pause=400&color=7EE787&background=0D1117&multiline=true&repeat=false&width=820&height=220&lines=%24+whoami;Rohan+Bhatia+%C2%B7+GenAI+%2F+LLM+Engineer;%24+cat+now.txt;%E2%86%92+just+shipped+ClauseLens%3A+AI+rental+lease+analyzer;%24+ls+shipped%2F;clauselens%2F+++gc-ledger%2F" alt="$ whoami → Rohan Bhatia · GenAI / LLM Engineer · shipped ClauseLens" />
 
 </td>
 </tr>
@@ -13,7 +13,6 @@
 
 <p align="center">
   <code>🧠 GenAI / LLM Engineer</code>&nbsp;
-  <code>📄 ICICC '24 Researcher</code>&nbsp;
   <code>💼 ex-AI Consultant</code>
 </p>
 
@@ -29,7 +28,6 @@ I spent years on the **business side of AI**: selling it, consulting on it, and 
 
 - 🔨 **Building** LLM backends, RAG pipelines & AI agents, one project at a time
 - 📈 **Growing in public**: every week ships something, every day gets logged
-- 📄 **Published** AI + NLP research at **ICICC 2024**
 - 💡 **My edge:** I've seen what businesses actually need from AI, so I build for real problems, not demos
 
 </td>
@@ -42,8 +40,8 @@ class Rohan:
                         "AI Consultant",
                         "Consultant @ Sirion"]
         self.now     = "GenAI / LLM Engineer"
-        self.building = "ClauseLens 🔍"
-        self.shipped = ["llm-router",
+        self.latest  = "ClauseLens 🔍"
+        self.shipped = ["ClauseLens",
                         "GC-Ledger"]
         self.mode    = "learn → build → ship"
 
@@ -57,45 +55,48 @@ class Rohan:
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4">
 
-## 🔨 Now Building: ClauseLens 🔍
+## 🧩 Tech Stack
 
-> **AI-powered rental agreement analyzer for Indian residential leases.** Give it a lease PDF, and ClauseLens answers 15 fixed questions about it (deposit terms, late fees and more). Every answer comes with the exact quoted line and page number as proof, or is marked as not stated.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Docling-1F4E79?style=for-the-badge" alt="Docling" />
+  <img src="https://img.shields.io/badge/RAG-FF6B6B?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-6A11CB?style=for-the-badge" alt="LLM Evaluation" />
+</p>
 
-It's my flagship project, and it fuses my **contract-intelligence background (Sirion)** with **LLM engineering**.
-
-- 🧾 **Every fact = answer + exact quote + page + status** (`found` / `not_stated` / `unclear`)
-- 🔎 Search finds the right clauses (and I measure how often it does); a separate check confirms each quote really exists in the PDF
-- 🚩 Risk flags come from plain Python rules (the LLM extracts, the code judges)
-- 🔀 Runs on a **custom LLM router** I built from scratch for it: retry, backup model and response cache
-- ⚖️ Informational only, not legal advice
-
-**Where it stands:**
-
-| Day | What gets built | Status |
-|:---:|---|:---:|
-| 1 | 15-question schema, 5 synthetic test leases with 75 hand-checked answers, tests | ✅ Done |
-| 2 | Read the PDF and split it into clauses with page numbers (Docling) | ✅ Done |
-| 3 | LLM router for Gemini: retry, backup model, cache | ✅ Done |
-| 4 | Find the right clauses for a question (embeddings + vector database), measured with hit@k | ✅ Done |
-| 5 | Gemini answers the 15 questions, every quote checked against the PDF, scored against the checked answers | ✅ Done |
-| 6 | Lease classifier, risk rules in plain Python, human-review list for unsure answers | ✅ Done |
-| 7–10 | Q&A with citations, backend API, accuracy report, web page, Docker | ⏳ Next: Day 7 |
-
-**10 build days + 3 buffer days** · progress logged in `PROGRESS.md`
-
-![](https://geps.dev/progress/60)
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4">
 
-## 📄 Published Research
+## 🚀 Latest Build: [ClauseLens](https://github.com/rohan-bhxtia/ClauseLens) 🔍
 
-> ### 🕉️ [GitaVerse: The Ultimate Solution](https://ssrn.com/abstract=5101288)
-> <img src="https://img.shields.io/badge/ICICC-2024-6a11cb?style=flat-square" /> <img src="https://img.shields.io/badge/DOI-10.2139%2Fssrn.5101288-2575fc?style=flat-square" />
->
-> *Proceedings of the International Conference on Innovative Computing & Communication (ICICC 2024)*
-> Kirty Gupta, **Rohan Bhatia**, Rohit Kumar Saxena, Deepti Chopra
->
-> A conversational **AI + NLP assistant** that turns Bhagavad Gita wisdom into practical stress management, with personalised insights, coping tips and mindfulness exercises. We evaluated it with user feedback and stress levels measured before and after use.
+> **AI-powered rental agreement analyzer for Indian residential leases.** Upload a lease PDF to get 15 key terms, each with the exact quoted line and page number, or marked as not stated. Then ask questions and get cited answers.
 
+It brings together my **contract-intelligence background (Sirion)** and **LLM engineering**.
+
+- 🧾 **Every fact = answer + exact quote + page + status** (`found` / `not_stated` / `unclear`)
+- 🔎 A check independent of the LLM confirms each quote exists in the PDF
+- 🚩 6 risk rules in plain Python (the LLM extracts, the code judges), plus a needs-review list
+- 🔀 Custom Gemini router: retry, backup model and response cache
+- 🧱 FastAPI backend, React web app, 149 automated tests (140 backend, 9 web)
+- ⚖️ Informational only, not legal advice
+
+**Measured on 5 synthetic leases (75 hand-checked answers):**
+
+| Metric | Result |
+|---|:---:|
+| Status accuracy | 94.7% (71/75) |
+| Answer accuracy, when the lease states one | 96.3% (52/54) |
+| Quotes found on the cited page | 100% (57/57) |
+| Hit@3, embedding search (offline test) | 100% (55/55) |
+| Hit@3, TF-IDF search (used by the app) | 83.6% |
+
+*Early numbers on clean sample leases. Results on real leases may be lower.*
+
+👉 **[Code, setup and demo](https://github.com/rohan-bhxtia/ClauseLens#readme)**
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4">
 
@@ -103,11 +104,10 @@ It's my flagship project, and it fuses my **contract-intelligence background (Si
 
 | # | Project | What I learned / will learn | Status |
 |:---:|---|---|:---:|
-| **01** | 🔀 **[llm-router](https://github.com/rohan-bhxtia/llm-router)** | Multi-provider LLM interface, adapters, mocked testing | ![](https://geps.dev/progress/100) |
-| **02** | 💸 **[GC-Ledger](https://github.com/rohan-bhxtia/GC-Ledger)** | LLM extraction pipeline: expenses, commitments & events from WhatsApp chats | ![](https://geps.dev/progress/100) |
-| **03** | 🔍 **ClauseLens** | Document intelligence: PDF parsing, typed extraction, embedding search with a vector DB, quote verification, custom LLM router | ![](https://geps.dev/progress/60) |
-| **04** | 🔎 **Next up:** RAG / hybrid search project | Embeddings, vector DBs, retrieval | ![](https://geps.dev/progress/0) |
-| **05** | 🤖 **Next up:** AI agent project | Tool use, multi-step agents | ![](https://geps.dev/progress/0) |
+| **01** | 💸 **[GC-Ledger](https://github.com/rohan-bhxtia/GC-Ledger)** | LLM extraction pipeline: expenses, commitments & events from WhatsApp chats | ![](https://geps.dev/progress/100) |
+| **02** | 🔍 **[ClauseLens](https://github.com/rohan-bhxtia/ClauseLens)** | Document intelligence: PDF parsing, typed extraction, retrieval evaluation, quote verification, FastAPI | ![](https://geps.dev/progress/100) |
+
+🌱 **Still learning, and going deeper into AI.** Next project coming soon.
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" height="4">
 
