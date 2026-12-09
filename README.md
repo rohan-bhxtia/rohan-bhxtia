@@ -86,8 +86,12 @@ class Rohan:
 - ⛏️ Git history tools: blame and line history down to the commits that touched a line
 - 🔌 Exposed as an **MCP server** (FastMCP), so any MCP client can use the same tools
 - 🕸️ **LangGraph** map-reduce pipeline that summarizes each commit in parallel with Gemini
-- 🕵️ Next up: a ReAct investigator agent that follows the evidence and writes the story
+- 🕵️ **ReAct investigator agent** that pulls PRs and issues through gitarc's own MCP server, then writes a cited story of why the line exists
 - 🧰 Python 3.12, uv, LangGraph, LangChain, FastMCP, Gemini, Typer CLI
+ 
+**First real run** on [`httpx/_client.py:401`](https://github.com/encode/httpx/blob/master/httpx/_client.py): 4 agent steps, 13 LLM calls, 18.9s, and the answer was traced to PR #1532 and issue #1498.
+ 
+🔜 Next up: citation verification, so every claim in the story is checked against real git and GitHub data.
  
 *Work in progress, built in public one block at a time.*
  
@@ -128,7 +132,7 @@ It brings together my **contract-intelligence background (Sirion)** and **LLM en
 |:---:|---|---|:---:|
 | **01** | 💸 **[GC-Ledger](https://github.com/rohan-bhxtia/GC-Ledger)** | LLM extraction pipeline: expenses, commitments & events from WhatsApp chats | ![](https://geps.dev/progress/100) |
 | **02** | 🔍 **[ClauseLens](https://github.com/rohan-bhxtia/ClauseLens)** | Document intelligence: PDF parsing, typed extraction, retrieval evaluation, quote verification, FastAPI | ![](https://geps.dev/progress/100) |
-| **03** | 🧭 **[gitarc](https://github.com/rohan-bhxtia/GitArc)** | AI agents: LangGraph pipelines, MCP servers, tool calling, ReAct agents, cited answers from git history | ![](https://geps.dev/progress/30) |
+| **03** | 🧭 **[gitarc](https://github.com/rohan-bhxtia/GitArc)** | AI agents: LangGraph pipelines, MCP servers, tool calling, ReAct agents, cited answers from git history | ![](https://geps.dev/progress/40) |
  
 🌱 **Still learning, and going deeper into AI agents.** gitarc is in progress now.
  
