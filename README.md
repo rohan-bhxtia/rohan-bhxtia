@@ -107,7 +107,7 @@ class Rohan:
 > **An AI agent that answers "why does this line of code exist?"** Give it a file and a line (from a local repo or a public GitHub link). It digs through the git history, pull requests and issues behind that line and writes the story of why it's there. Every claim is cited to a real commit, PR or issue.
  
 <p align="center">
-  <a href="https://gitarc.onrender.com"><img src="https://img.shields.io/badge/▶_Live_demo-gitarc.onrender.com-34F5A5?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://gitarc-v2.onrender.com"><img src="https://img.shields.io/badge/▶_Live_demo-gitarc.onrender.com-34F5A5?style=for-the-badge" alt="Live demo" /></a>
   <a href="https://github.com/rohan-bhxtia/GitArc"><img src="https://img.shields.io/badge/Code-rohan--bhxtia%2FGitArc-181717?style=for-the-badge&logo=github" alt="Code" /></a>
 </p>
  
