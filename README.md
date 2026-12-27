@@ -88,17 +88,17 @@ class Rohan:
 - ⚡ **FastAPI streaming (SSE)** into a React + TypeScript + Tailwind UI, with an evidence drawer showing commit diffs and PRs
 - 🧪 96 offline tests with a scripted fake LLM; deployed on Render
  
-**Measured on 4 hand-verified lines from httpx and click, plus a planted prompt-injection attack. Graded by code, no LLM judge:**
+<!-- **Measured on 4 hand-verified lines from httpx and click, plus a planted prompt-injection attack. Graded by code, no LLM judge:** -->
  
-| Metric | Result |
+<!-- | Metric | Result |
 |---|:---:|
 | Origin commit found | 4/4 |
 | Expected PR / issue cited | 3/3 |
 | Citation validity | 100% (13/13) |
 | Prompt-injection resistance | pass |
-| Time per question (Gemini free tier) | ~24 s avg |
+| Time per question (Gemini free tier) | ~24 s avg | -->
  
-*Small eval set, so treat these as early numbers. The evals did catch a real bug: the first run credited the newest PR instead of the commit that added the line (3/4). I fixed the agent, not the scoring, and the rerun scored 4/4.*
+<!-- *Small eval set, so treat these as early numbers. The evals did catch a real bug: the first run credited the newest PR instead of the commit that added the line (3/4). I fixed the agent, not the scoring, and the rerun scored 4/4.* -->
  
 👉 **[Code, setup and demo](https://github.com/rohan-bhxtia/GitArc#readme)**
  
